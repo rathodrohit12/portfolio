@@ -1,0 +1,208 @@
+\documentclass[letterpaper,11pt]{article}
+
+%------------ PACKAGES ------------
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{hyperref}
+
+%------------ COLORS ------------
+\definecolor{navy}{RGB}{0, 47, 108}
+\definecolor{blue}{RGB}{0, 90, 180}
+\definecolor{body}{RGB}{30, 30, 30}
+\definecolor{muted}{RGB}{80, 80, 80}
+
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=blue}
+
+%------------ PAGE GEOMETRY ------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{5pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.10in}
+\addtolength{\topmargin}{-0.68in}
+\addtolength{\textheight}{1.4in}
+
+\setlength{\tabcolsep}{0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+
+%------------ SECTION FORMATTING ------------
+\titleformat{\section}{
+  \vspace{-4pt}\color{navy}\scshape\raggedright\large\bfseries
+}{}{0em}{}[
+\vspace{-8pt}{\color{blue}\rule{\linewidth}{1pt}}\vspace{-6pt}
+]
+
+%------------ CUSTOM COMMANDS ------------
+
+% Filled round bullet
+\newcommand{\resumeItem}[1]{%
+  \item[\textcolor{blue}{\textbullet}]\small{\color{body}#1}\vspace{-1pt}%
+}
+
+% Company/institution block
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{2pt}\item[]%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\color{navy}\large #1} & \small\textbf{\color{muted}#2} \\[-1pt]
+    \textit{\small\color{muted}#3} & \textit{\small\color{muted}#4}
+  \end{tabular*}\vspace{-5pt}%
+}
+
+% Project heading: Name | Tech  (Date + GitHub right)
+\newcommand{\resumeProjectHeading}[4]{%
+  \vspace{4pt}\item[]%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\color{navy}#1} & \small #4 \\[-1pt]
+    \textit{\small\color{muted}#2} & \small #3
+  \end{tabular*}\vspace{-7pt}%
+}
+
+\newcommand{\resumeItemListStart}{%
+  \begin{itemize}[leftmargin=1.6em, itemsep=1pt, topsep=3pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
+
+\newcommand{\sectionListStart}{\begin{itemize}[leftmargin=0pt, label={}]}
+\newcommand{\sectionListEnd}{\end{itemize}}
+
+%==========================================================
+%                  RESUME BEGINS
+%==========================================================
+\begin{document}
+\color{body}
+
+%------------- HEADER -------------
+\begin{center}
+  {\fontsize{26}{32}\selectfont\scshape\color{navy}\textbf{Rohit Rathod}}\\[4pt]
+  \faPhone\ +91\,9607632191\enspace
+  \textcolor{muted}{|}\enspace
+  \href{mailto:rohit8064r@gmail.com}{\faEnvelope\ rohit8064r@gmail.com}\enspace
+  \textcolor{muted}{|}\enspace
+  \href{https://linkedin.com/in/rohitrathod12/}{\faLinkedin\ rohitrathod12}\enspace
+  \textcolor{muted}{|}\enspace
+  \href{https://github.com/rathodrohit12}{\faGithub\ rathodrohit12}\enspace
+\end{center}
+\vspace{-6pt}
+
+%------------- PROFILE SUMMARY -------------
+\section{Profile Summary}
+\vspace{3pt}
+{\small\color{body}
+Java Fullstack Developer with \textbf{2+ years of professional experience}, building production-grade microservices and enterprise web applications. Skilled in \textbf{Spring Boot, React, REST APIs, Microservices Architecture} and integrating \textbf{AI/ML solutions} (OpenCV, LangChain, OpenAI API) into real-world systems. Strong foundation in SOLID principles, system design, and end-to-end software delivery in Agile environments.}
+\vspace{-4pt}
+
+%------------- EXPERIENCE -------------
+\section{Experience}
+\sectionListStart
+
+  \resumeSubheading
+    {Forbes \& Company Limited}{June 2025 -- Present}
+    {Graduate Engineer Trainee \textnormal{--} Java Developer}{Ch.\ Sambhajinagar, Maharashtra}
+  \resumeItemListStart
+    \resumeItem{Designed and shipped an \textbf{Internal Timesheet Application} (Spring Boot + React) adopted company-wide, automating productivity tracking and reducing manual reporting effort.}
+    \resumeItem{Built a \textbf{Laser Recommendation Engine} (React + Spring Boot) delivering data-driven hardware suggestions, cutting manual hardware selection time significantly.}
+    \resumeItem{Optimized and upgraded legacy \textbf{Java-based enterprise marking web applications}, improving performance and extending feature sets for B2B customers.}
+    \resumeItem{Engineered utility software for automated VIN generation and manufacturing traceability, deployed directly on the production line.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Androjavatech4u}{July 2024 -- May 2025}
+    {Java Developer Intern \textnormal{}}{Remote}
+  \resumeItemListStart
+    \resumeItem{Delivered \textbf{4+ production-style spring projects}  using Spring Boot, JPA/Hibernate and MySQL.}
+    \resumeItem{Designed and optimized RESTful APIs achieving a \textbf{30\% reduction in response time} through query optimization and caching strategies.}
+    \resumeItem{Secured applications with \textbf{Spring Security} across multiple projects; executed 50+ debugging and integration test cycles.}
+  \resumeItemListEnd
+
+\sectionListEnd
+\vspace{-6pt}
+
+%------------- PROJECTS -------------
+\section{Projects}
+\sectionListStart
+
+  \resumeProjectHeading
+    {E-Shopping Platform}
+    {Spring Boot $\cdot$ Feign $\cdot$ JWT $\cdot$ Kafka $\cdot$ MongoDB $\cdot$ PostgreSQL $\cdot$ Docker}
+%    {\textbf{\color{muted}May 2025}}
+{\textbf{\color{muted}}}
+    {\href{https://github.com/rathodrohit12/ecommerce-platform-microservices}{\textcolor{blue}{\faGithub\,GitHub}}
+
+%\enspace
+% \href{https://your-demo-link.com}{\textcolor{blue}{\faLink\,Live}}
+
+}
+  \resumeItemListStart
+    \resumeItem{Architected a \textbf{cloud-native microservices e-commerce backend} with 30+ REST APIs across customer, order, inventory, and payment services.}
+    \resumeItem{Secured the platform using \textbf{OAuth2 + JWT}, Spring Security, and API Gateway with route-level authorization policies.}
+    \resumeItem{Configured \textbf{Eureka service discovery} and Feign Clients; integrated \textbf{Kafka} for asynchronous event streaming between services.}
+    \resumeItem{Containerized all services with \textbf{Docker Compose}; centralized config via Spring Cloud Config Server.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Employee Management System}
+    {Spring Boot $\cdot$ Spring Security $\cdot$ JPA $\cdot$ Thymeleaf $\cdot$ Bootstrap $\cdot$ MySQL}
+    {\textbf{\color{muted}}}
+    {\href{https://github.com/rathodrohit12/user-management-system-with-spring-security}{\textcolor{blue}{\faGithub\,GitHub}}
+
+%\enspace
+%     \href{https://your-demo-link.com}{\textcolor{blue}{\faLink\,Live}}
+
+}
+  \resumeItemListStart
+    \resumeItem{Built a fullstack HR application managing \textbf{500+ employee profiles} with CRUD, pagination, search and role-based dashboards.}
+    \resumeItem{Implemented \textbf{Spring Security RBAC} (Admin / Manager / User) with custom login, session management and access control.}
+    \resumeItem{Designed a responsive UI using Thymeleaf + Bootstrap 5 with server-side form validation and role-conditional rendering.}
+  \resumeItemListEnd
+
+\sectionListEnd
+\vspace{-6pt}
+
+%------------- TECHNICAL SKILLS -------------
+\section{Technical Skills}
+{\small\color{body}
+\begin{tabular}{@{}l@{\hspace{18pt}}l}
+  \textbf{Languages}          & Java,\ Python,\ JavaScript,\ TypeScript,\ SQL,\ C/C++,\ C\#,\ HTML/CSS \\[2pt]
+  \textbf{Backend}            & Spring Boot,\ Spring Security,\ Hibernate/JPA,\ Microservices,\ REST API,\ Kafka,\ Redis \\[2pt]
+  \textbf{Frontend}           & React.js,\ Thymeleaf,\ Bootstrap 5,\ Tailwind CSS \\[2pt]
+  \textbf{Databases}          & MySQL,\ PostgreSQL,\ MongoDB,\ Oracle \\[2pt]
+  \textbf{DevOps \& Tools}    & Docker,\ Git,\ GitHub,\ Maven,\ Jenkins,\ IntelliJ IDEA,\ Postman,\ VS Code \\[2pt]
+
+\end{tabular}
+}
+\vspace{-4pt}
+
+%------------- EDUCATION -------------
+\section{Education}
+\sectionListStart
+  \resumeSubheading
+    {Government College of Engineering, Aurangabad}{Nov 2021 -- May 2025}
+    {B.Tech -- Information Technology}{CGPA: \textbf{8.01\,/\,10}\hspace{3em}Ch.\ Sambhajinagar}
+  \resumeSubheading
+    {Late Narayanrao Pawar Jr College, Hatnoor}{June 2019 -- May 2020}
+    {Higher Secondary Certificate (12th) -- Science}{Score: \textbf{80.15\%}\hspace{3em}Ch.\ Sambhajinagar}
+\sectionListEnd
+\vspace{-6pt}
+
+%------------- CERTIFICATIONS & ACHIEVEMENTS -------------
+\section{Certifications \& Achievements}
+\resumeItemListStart
+  \resumeItem{\textbf{NASSCOM Software Development Program} -- Java specialization, \textbf{Gold distinction} (72\%), NASSCOM Future Skills Prime.}
+  \resumeItem{\textbf{NPTEL Java Programming} -- Certified with \textbf{81\% score}, IIT Kharagpur (\textit{Elite} category).}
+  \resumeItem{Active practitioner of \textbf{AI-assisted development}: GitHub Copilot, ChatGPT prompt engineering, and LLM API integration.}
+\resumeItemListEnd
+
+\end{document}
