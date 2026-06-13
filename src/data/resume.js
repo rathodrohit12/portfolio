@@ -102,13 +102,6 @@ export const education = [
     detail: 'CGPA: 8.01 / 10',
     location: 'Ch. Sambhajinagar',
   },
-  {
-    school: 'Late Narayanrao Pawar Jr College, Hatnoor',
-    degree: 'Higher Secondary Certificate (12th) — Science',
-    period: 'June 2019 — May 2020',
-    detail: 'Score: 80.15%',
-    location: 'Ch. Sambhajinagar',
-  },
 ]
 
 export const certifications = [
