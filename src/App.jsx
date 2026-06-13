@@ -8,16 +8,16 @@ import Education from './components/Education'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Spotlight from './components/Spotlight'
-import Marquee from './components/Marquee'
+import SideRail from './components/SideRail'
 
 export default function App() {
   return (
-    <div className="grain relative min-h-screen overflow-x-hidden">
+    <div className="noise relative min-h-screen overflow-x-hidden">
       <Spotlight />
       <Navbar />
-      <main>
+      <SideRail />
+      <main className="relative z-10">
         <Hero />
-        <Marquee />
         <About />
         <Experience />
         <Projects />

@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 
 const links = [
-  { id: 'about', label: 'About' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'education', label: 'Education' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'about', label: 'About', num: '01' },
+  { id: 'experience', label: 'Experience', num: '02' },
+  { id: 'projects', label: 'Projects', num: '03' },
+  { id: 'skills', label: 'Skills', num: '04' },
+  { id: 'education', label: 'Education', num: '05' },
+  { id: 'contact', label: 'Contact', num: '06' },
 ]
 
 export default function Navbar() {
@@ -54,9 +54,9 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
         <button
           onClick={() => go('hero')}
-          className="font-mono text-lg font-bold tracking-tight text-white"
+          className="font-display text-lg font-bold tracking-tight text-white"
         >
-          <span className="text-brand-400">{'</'}</span>rohit<span className="text-brand-400">{'>'}</span>
+          rohit<span className="text-brand-400">.dev</span>
         </button>
 
         <ul className="hidden items-center gap-1 md:flex">
@@ -70,6 +70,9 @@ export default function Navbar() {
                     : 'text-slate-300 hover:text-white'
                 }`}
               >
+                <span className="mr-1 font-mono text-xs text-brand-400/80">
+                  {l.num}.
+                </span>
                 {l.label}
               </button>
             </li>

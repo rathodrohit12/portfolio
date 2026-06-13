@@ -46,7 +46,7 @@ export default {
         float: 'float 6s ease-in-out infinite',
         glow: 'glow 5s ease-in-out infinite',
         marquee: 'marquee 28s linear infinite',
-        blink: 'blink 1s step-end infinite',
+        blink: 'blink 1.1s step-end infinite',
       },
     },
   },

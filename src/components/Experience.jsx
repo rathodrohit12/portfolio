@@ -5,7 +5,7 @@ import { Briefcase, MapPin, CheckCircle2 } from 'lucide-react'
 export default function Experience() {
   return (
     <section id="experience" className="section-pad">
-      <SectionTitle index="02" eyebrow="Career" title="Experience" />
+      <SectionTitle index="02" eyebrow="Career" title="Where I've Worked" />
 
       <div className="relative mx-auto max-w-3xl">
         <div className="absolute left-4 top-2 bottom-2 w-px bg-gradient-to-b from-brand-500 via-brand-700/50 to-transparent sm:left-5" />

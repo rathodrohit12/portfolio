@@ -10,10 +10,23 @@ const icons = {
   'DevOps & Tools': Wrench,
 }
 
+const allTech = [...new Set(skills.flatMap((g) => g.items))]
+
 export default function Skills() {
   return (
     <section id="skills" className="section-pad">
       <SectionTitle index="04" eyebrow="Toolbox" title="Technical Skills" />
+
+      {/* Infinite marquee of technologies */}
+      <div className="marquee-mask mb-12 overflow-hidden">
+        <div className="flex w-max animate-marquee gap-3 hover:[animation-play-state:paused]">
+          {[...allTech, ...allTech].map((t, i) => (
+            <span key={i} className="chip-mono whitespace-nowrap">
+              {t}
+            </span>
+          ))}
+        </div>
+      </div>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((group, i) => {
