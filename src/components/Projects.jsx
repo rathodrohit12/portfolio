@@ -5,7 +5,7 @@ import { Github, FolderGit2, ArrowUpRight } from 'lucide-react'
 export default function Projects() {
   return (
     <section id="projects" className="section-pad">
-      <SectionTitle eyebrow="My Work" title="Featured Projects" />
+      <SectionTitle index="03" eyebrow="My Work" title="Featured Projects" />
 
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p, i) => (

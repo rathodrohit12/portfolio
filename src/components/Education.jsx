@@ -5,7 +5,7 @@ import { GraduationCap, Award } from 'lucide-react'
 export default function Education() {
   return (
     <section id="education" className="section-pad">
-      <SectionTitle eyebrow="Background" title="Education & Achievements" />
+      <SectionTitle index="05" eyebrow="Background" title="Education & Achievements" />
 
       <div className="grid gap-8 lg:grid-cols-2">
         <div>

@@ -12,7 +12,7 @@ const highlights = [
 export default function About() {
   return (
     <section id="about" className="section-pad">
-      <SectionTitle eyebrow="Who I Am" title="About Me" />
+      <SectionTitle index="01" eyebrow="Who I Am" title="About Me" />
 
       <div className="grid gap-10 md:grid-cols-[1.3fr_1fr]">
         <Reveal>

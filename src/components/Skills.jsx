@@ -13,7 +13,7 @@ const icons = {
 export default function Skills() {
   return (
     <section id="skills" className="section-pad">
-      <SectionTitle eyebrow="Toolbox" title="Technical Skills" />
+      <SectionTitle index="04" eyebrow="Toolbox" title="Technical Skills" />
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((group, i) => {

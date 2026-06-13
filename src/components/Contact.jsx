@@ -12,7 +12,7 @@ const items = [
 export default function Contact() {
   return (
     <section id="contact" className="section-pad">
-      <SectionTitle eyebrow="Get In Touch" title="Let's Work Together" />
+      <SectionTitle index="06" eyebrow="Get In Touch" title="Let's Work Together" />
 
       <Reveal>
         <div className="card relative overflow-hidden p-8 text-center sm:p-12">

@@ -54,9 +54,9 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
         <button
           onClick={() => go('hero')}
-          className="text-lg font-extrabold tracking-tight text-white"
+          className="font-mono text-lg font-bold tracking-tight text-white"
         >
-          Rohit<span className="text-brand-400">.</span>
+          <span className="text-brand-400">{'</'}</span>rohit<span className="text-brand-400">{'>'}</span>
         </button>
 
         <ul className="hidden items-center gap-1 md:flex">

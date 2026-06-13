@@ -14,14 +14,24 @@ export default function Reveal({ children, delay = 0, y = 24, className = '' }) 
   )
 }
 
-export function SectionTitle({ eyebrow, title }) {
+export function SectionTitle({ eyebrow, title, index = '01' }) {
   return (
-    <Reveal className="mb-12 text-center">
-      <p className="mb-2 text-sm font-semibold uppercase tracking-[0.25em] text-brand-400">
-        {eyebrow}
-      </p>
-      <h2 className="text-3xl font-extrabold text-white sm:text-4xl">{title}</h2>
-      <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-brand-500 to-fuchsia-500" />
+    <Reveal className="mb-12">
+      <div className="flex items-end gap-4">
+        <span className="font-mono text-5xl font-bold text-brand-500/25 sm:text-6xl">
+          {index}
+        </span>
+        <div className="pb-1">
+          <p className="mono-label mb-1">{eyebrow}</p>
+          <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            {title}
+          </h2>
+        </div>
+      </div>
+      <div className="mt-4 flex items-center gap-3">
+        <div className="h-px w-16 bg-brand-500" />
+        <div className="h-px flex-1 bg-white/10" />
+      </div>
     </Reveal>
   )
 }

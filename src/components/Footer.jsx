@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-white/10 py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-5 sm:flex-row sm:justify-between sm:px-8">
         <p className="text-sm text-slate-400">
-          &copy; {new Date().getFullYear()} {profile.name}. Built with React &amp; Tailwind CSS.
+          &copy; {new Date().getFullYear()} {profile.name}.
         </p>
 
         <div className="flex items-center gap-3">
