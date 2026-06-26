@@ -22,7 +22,7 @@ export const stats = [
 export const experience = [
   {
     company: 'Forbes & Company Limited',
-    role: 'Graduate Engineer Trainee — Java Developer',
+    role: 'Software Engineer — Java Developer',
     period: 'June 2025 — Present',
     location: 'Ch. Sambhajinagar, Maharashtra',
     points: [
@@ -33,14 +33,14 @@ export const experience = [
     ],
   },
   {
-    company: 'Androjavatech4u',
+    company: 'Surya Automation Tech ',
     role: 'Java Developer Intern',
-    period: 'July 2024 — May 2025',
+    period: 'July 2024 — April 2025',
     location: 'Remote',
     points: [
-      'Delivered 4+ production-style Spring projects using Spring Boot, JPA/Hibernate and MySQL.',
-      'Designed and optimized RESTful APIs achieving a 30% reduction in response time through query optimization and caching strategies.',
-      'Secured applications with Spring Security across multiple projects; executed 50+ debugging and integration test cycles.',
+      'Delivered 5+ production-style freelancing spring projects using Spring Boot, JPA/Hibernate and MySQL.',
+      'Designed and optimized RESTful APIs and used query optimization and caching strategies.',
+      'Secured applications with Spring Security across multiple projects; used unit testing and integration test cycles.',
     ],
   },
 ]
@@ -79,6 +79,10 @@ export const skills = [
   {
     category: 'Backend',
     items: ['Spring Boot', 'Spring Security', 'Hibernate/JPA', 'Microservices', 'REST API', 'Kafka', 'Redis'],
+  },
+  {
+    category: 'AI & LLM',
+    items: ['Spring AI', 'LangChain4j', 'OpenAI API', 'Prompt Engineering', 'RAG', 'Vector Databases', 'AI Agent Integration'],
   },
   {
     category: 'Frontend',
